@@ -1,0 +1,3 @@
+[submodule "FRIDAY-SUBMODULE"]
+	path = FRIDAY-SUBMODULE
+	url = https://github.com/ansenbless/FRIDAY-SUBMODULE.git
