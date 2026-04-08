@@ -1,0 +1,16 @@
+# Ignore build artifacts and compiled files
+*.o
+*.class
+*.dll
+*.exe
+*.out
+*.log
+*.tmp
+*.pid
+*.seed
+*.dSYM/
+
+# Ignore built directories
+bin/
+build/
+out/
